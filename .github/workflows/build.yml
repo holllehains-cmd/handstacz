@@ -11,7 +11,7 @@ jobs:
           java-version: '21'
           distribution: 'microsoft'
       - name: Unpack mod archive
-        run: unzip -o cs2hands-mod-v5.zip -x '.github/*'
+        run: unzip -o cs2hands-mod-v6.zip -x '.github/*'
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
