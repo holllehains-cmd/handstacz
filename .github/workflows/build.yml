@@ -11,9 +11,11 @@ jobs:
           java-version: '21'
           distribution: 'microsoft'
       - name: Unpack mod archive
-        run: unzip -o cs2hands-mod.zip -x '.github/*'
+        run: unzip -o cs2hands-mod-v2.zip -x '.github/*'
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
       - name: Build JAR
-        run: chmod +x gradlew && ./gradlew build
+        run: gradle build
       - uses: actions/upload-artifact@v4
         with:
           name: mod
